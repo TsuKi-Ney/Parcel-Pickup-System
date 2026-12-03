@@ -108,7 +108,6 @@ cd ..\frontend
 npm run build
 ```
 
-本地验证结果：后端 11 项测试通过，前端 TypeScript 检查和生产构建通过。GitHub Actions 会在推送和 Pull Request 时运行同样的检查。
 
 ## 文档导航
 
