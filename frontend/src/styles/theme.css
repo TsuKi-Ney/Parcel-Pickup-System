@@ -1,0 +1,21 @@
+:root {
+  --bg: #f7f7f5;
+  --bg-strong: #f1f1ed;
+  --surface: #ffffff;
+  --surface-strong: #ffffff;
+  --line: #e9e9e4;
+  --text: #222a2d;
+  --text-soft: #727d80;
+  --primary: #334b5b;
+  --primary-strong: #263c4b;
+  --primary-soft: #edf2f4;
+  --accent: #d8845e;
+  --accent-soft: #fff2eb;
+  --danger: #c14f3e;
+  --success: #2d8254;
+  --shadow: 0 12px 32px rgba(35, 42, 46, 0.035);
+  --radius-xl: 26px;
+  --radius-lg: 22px;
+  --radius-md: 13px;
+  --font-sans: "Inter", "PingFang SC", "Microsoft YaHei", "微软雅黑", sans-serif;
+}

@@ -1,0 +1,18 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="url(#paint0_linear)"/>
+  <path d="M0 126H1600" stroke="rgba(255,255,255,0.08)"/>
+  <path d="M0 312H1600" stroke="rgba(255,255,255,0.08)"/>
+  <path d="M0 498H1600" stroke="rgba(255,255,255,0.08)"/>
+  <path d="M0 684H1600" stroke="rgba(255,255,255,0.08)"/>
+  <path d="M200 0V900" stroke="rgba(255,255,255,0.08)"/>
+  <path d="M600 0V900" stroke="rgba(255,255,255,0.08)"/>
+  <path d="M1000 0V900" stroke="rgba(255,255,255,0.08)"/>
+  <path d="M1400 0V900" stroke="rgba(255,255,255,0.08)"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E4034"/>
+      <stop offset="1" stop-color="#166F5C"/>
+    </linearGradient>
+  </defs>
+</svg>
+
